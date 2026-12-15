@@ -67,11 +67,12 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=vedithamotalapukula&show_icons=true&theme=tokyonight&hide_border=true" width="95%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=vedithamotapalukula&show_icons=true&theme=tokyonight&hide_border=true" width="95%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedithamotalapukula&layout=compact&theme=tokyonight&hide_border=true" width="95%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedithamotapalukula&layout=compact&theme=tokyonight&hide_border=true" width="95%"/>
 
 </div>
+
 
 ---
 
